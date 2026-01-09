@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Clothes Collection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Clothes Collection</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="bags.html">Bags</a>
+    <a href="clothes.html">Clothes</a>
+    <a href="shoes.html">Shoes</a>
+    <a href="cart.html">Cart🛒</a>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <h2 class="neon">Modern Clothing</h2>
+  <p>Style that matches your lifestyle</p>
+</section>
+
+<section class="products">
+
+  <div class="product">
+    <img src="https://cdn.pixabay.com/photo/2015/01/16/15/01/fashion-601553_960_720.jpg">
+    <h3>Classic Jacket</h3>
+    <p>$95</p>
+    <button onclick="addToCart('Leather Hand Bag', 120)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://cdn.pixabay.com/photo/2019/10/23/08/17/hanger-4570806_960_720.jpg">
+    <h3>Casual Hoodie</h3>
+    <p>$70</p>
+    <button onclick="addToCart('Leather Hand Bag', 120)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://cdn.pixabay.com/photo/2025/05/20/10/57/t-shirt-9611374_960_720.jpg">
+    <h3>Premium T-Shirt</h3>
+    <p>$35</p>
+    <button onclick="addToCart('Leather Hand Bag', 120)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://cdn.pixabay.com/photo/2015/08/01/18/32/female-diet-870519_960_720.jpg">
+    <h3>Denim Jeans</h3>
+    <p>$80</p>
+    <button onclick="addToCart('Leather Hand Bag', 120)">Add to Cart</button>
+  </div>
+
+</section>
+<script src="script.js"></script>
+<div id="toast">Added to cart</div>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Checkout</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="cart.html">Cart</a>
+  </nav>
+</header>
+
+<section class="checkout-container">
+  <h2 class="neon">Payment Details</h2>
+
+  <form onsubmit="pay(event)">
+    
+    
+    <label>Full Name</label>
+    <input type="text" required>
+
+    <label>Email</label>
+    <input type="email" required>
+
+    <label>Address</label>
+    <input type="text" required>
+
+    <h3>Payment Method</h3>
+
+    <div class="payment-methods">
+      <label>
+        <input type="radio" name="payment" value="card" checked onchange="handlePaymentChange()">
+        Credit Card 💳
+      </label>
+    
+      <label>
+        <input type="radio" name="payment" value="paypal" onchange="handlePaymentChange()">
+        PayPal 🅿️
+      </label>
+    
+      <label>
+        <input type="radio" name="payment" value="cash" onchange="handlePaymentChange()">
+        Cash on Delivery 🚚
+      </label>
+    </div>
+    
+    <!-- CREDIT CARD FORM -->
+    <div id="card-form" class="payment-form">
+      <label>Card Number</label>
+      <input type="text" placeholder="1234 5678 9012 3456">
+    
+      <label>Card Holder</label>
+      <input type="text" placeholder="John Doe">
+    
+      <label>Expiry Date</label>
+      <input type="text" placeholder="MM/YY">
+    
+      <label>CVV</label>
+      <input type="password" placeholder="123">
+    </div>
+    
+    <!-- PAYPAL FORM -->
+    <div id="paypal-form" class="payment-form">
+      <label>PayPal Email</label>
+      <input type="email" placeholder="email@example.com">
+    </div>
+    <p id="delivery-fee" style="display:none; color:#ccc; font-size:14px;">
+      Cash on Delivery Fee: $5
+    </p>
+    <div class="checkout-total">
+      <p>Total Amount</p>
+      <h3>$<span id="checkout-total">0</span></h3>
+    </div>
+    <div id="delivery-note" class="delivery-note">
+      + $5 Cash on Delivery Fee
+    </div>
+    <button type="submit">Pay Now</button>
+
+  </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

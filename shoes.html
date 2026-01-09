@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shoes Collection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Shoes Collection</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="bags.html">Bags</a>
+    <a href="clothes.html">Clothes</a>
+    <a href="shoes.html">Shoes</a>
+    <a href="cart.html">Cart🛒</a>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <h2 class="neon">Premium Shoes</h2>
+  <p>Comfort, performance & modern design</p>
+</section>
+
+<section class="products">
+
+  <div class="product">
+    <img src="https://cdn.pixabay.com/photo/2020/07/19/05/29/adidas-5418991_960_720.jpg">
+    <h3>Sport Sneakers</h3>
+    <p>$120</p>
+    <button onclick="addToCart('Sport Sneakers', 120)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://cdn.pixabay.com/photo/2016/11/19/18/06/feet-1840619_960_720.jpg">
+    <h3>Urban Street Shoes</h3>
+    <p>$95</p>
+    <button onclick="addToCart('Urban street shoes', 95)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://cdn.pixabay.com/photo/2016/09/21/12/23/wingtip-1684702_960_720.jpg">
+    <h3>Classic Leather Shoes</h3>
+    <p>$140</p>
+    <button onclick="addToCart('Classic leather shoes', 140)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://cdn.pixabay.com/photo/2020/07/19/05/31/nike-5418992_960_720.jpg">
+    <h3>High Top Sneakers</h3>
+    <p>$110</p>
+    <button onclick="addToCart('High top Sneakers', 110)">Add to Cart</button>
+  </div>
+
+</section>
+<div id="toast">Added to cart</div>
+<script src="script.js"></script>
+</body>
+</html>

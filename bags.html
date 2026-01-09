@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bags Collection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Bags Collection</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="bags.html">Bags</a>
+    <a href="clothes.html">Clothes</a>
+    <a href="shoes.html">Shoes</a>
+    <a href="cart.html">Cart🛒</a>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <h2 class="neon">Premium Bags</h2>
+  <p>Designed for style, comfort & daily use</p>
+</section>
+
+<section class="products">
+
+  <div class="product">
+    <img src="https://cdn.pixabay.com/photo/2018/10/06/14/47/leather-craft-3727994_960_720.jpg">
+    <h3>Leather Hand Bag</h3>
+    <p>$120</p>
+    <button onclick="addToCart('Leather Hand Bag', 120)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://cdn.pixabay.com/photo/2016/11/29/05/42/backpack-1867591_960_720.jpg">
+    <h3>Travel Backpack</h3>
+    <p>$150</p>
+    <button onclick="addToCart('Leather Hand Bag', 120)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://cdn.pixabay.com/photo/2017/08/10/08/49/leather-2620131_960_720.jpg">
+    <h3>Office Laptop Bag</h3>
+    <p>$95</p>
+    <button onclick="addToCart('Leather Hand Bag', 120)">Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <img src="https://cdn.pixabay.com/photo/2017/07/04/18/27/bag-brown-2472099_960_720.jpg">
+    <h3>Mini Shoulder Bag</h3>
+    <p>$75</p>
+    <button onclick="addToCart('Leather Hand Bag', 120)">Add to Cart</button>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+<div id="toast">Added to cart</div>
+</body>
+</html>
